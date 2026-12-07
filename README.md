@@ -61,6 +61,10 @@ Stop a worker with `Ctrl + C`.
 3. Run `python3 worker.py 5001` on the second machine (allow Python through its firewall).
 4. On the first machine run `python3 main.py <second-machine-ip>:5001`.
 
+Output
+
+Screenshots: output1.png, output2.png
+
 
 ## How it works
 
